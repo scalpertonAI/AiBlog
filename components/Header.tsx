@@ -24,6 +24,9 @@ export default function Header() {
             <Link href="/about" className="text-gray-300 hover:text-white transition-colors">
               About
             </Link>
+            <Link href="/meme-studio" className="gradient-text hover:opacity-80 transition-opacity font-semibold">
+              Meme Studio
+            </Link>
             <Link href="/contact" className="text-gray-300 hover:text-white transition-colors">
               Contact
             </Link>
@@ -50,6 +53,9 @@ export default function Header() {
               </Link>
               <Link href="/about" className="text-gray-300 hover:text-white transition-colors">
                 About
+              </Link>
+              <Link href="/meme-studio" className="gradient-text hover:opacity-80 transition-opacity font-semibold">
+                Meme Studio
               </Link>
               <Link href="/contact" className="text-gray-300 hover:text-white transition-colors">
                 Contact
